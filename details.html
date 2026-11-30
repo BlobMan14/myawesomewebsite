@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<style>
+    body {
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 50px;
+        background-color: #1c1c1c;
+        background-image:
+            linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+        background-size: 32px 32px;
+        color: white;
+    }
+    .btn {
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        border: 1px solid black;
+    }
+
+    .btn-green {
+        background-color: rgb(0, 255, 0);
+        color: black;
+    }
+
+    .btn-green:hover {
+            background-color: rgb(0, 200, 0);
+            cursor: pointer;
+        }
+</style>
+<div>
+    <h1>Details About My Awesome Website!</h1>
+    <p>My Awesome Website is a fantastic place because it just is!</p>
+    <button class="btn btn-green" onclick="window.location.href = 'index.html'">Back to Main Page</button>
+</div> 
